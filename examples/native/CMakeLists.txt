@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(DdsExample LANGUAGES C CXX)
+add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/../../../components/dds" dds)
+add_executable(dds_example main.cpp)
+target_link_libraries(dds_example PRIVATE dds::dds)

@@ -1,0 +1,26 @@
+menu "DDS-XRCE example"
+config DDS_EXAMPLE_HOST
+    string "DDS-XRCE agent hostname or IP address"
+    default "agent.example.invalid"
+config DDS_EXAMPLE_PORT
+    int "Agent UDP port"
+    range 1 65535
+    default 8888
+config DDS_EXAMPLE_CLIENT_KEY
+    hex "Unique nonzero XRCE client key"
+    range 0x1 0xffffffff
+    default 0x1
+config DDS_EXAMPLE_DOMAIN
+    int "DDS domain"
+    range 0 232
+    default 0
+config DDS_EXAMPLE_RELIABLE
+    bool "Use reliable XRCE streams (otherwise best effort)"
+    default y
+config DDS_EXAMPLE_PARTICIPANT_PROFILE
+    string "Optional agent participant profile reference"
+    default ""
+    help
+        Empty creates the participant from inline XML. A nonempty value must
+        name a participant profile loaded by the external XRCE agent.
+endmenu

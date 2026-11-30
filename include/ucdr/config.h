@@ -1,0 +1,14 @@
+#ifndef _MICROCDR_CONFIG_H_
+#define _MICROCDR_CONFIG_H_
+
+// ESP-OS fixed configuration for the unmodified upstream Micro-CDR 2.0.2.
+#define MICROCDR_VERSION_MAJOR 2
+#define MICROCDR_VERSION_MINOR 0
+#define MICROCDR_VERSION_MICRO 2
+#define MICROCDR_VERSION_STR "2.0.2"
+#if defined(__BYTE_ORDER__) && __BYTE_ORDER__ == __ORDER_BIG_ENDIAN__
+#define UCDR_MACHINE_ENDIANNESS UCDR_BIG_ENDIANNESS
+#else
+#define UCDR_MACHINE_ENDIANNESS UCDR_LITTLE_ENDIANNESS
+#endif
+#endif

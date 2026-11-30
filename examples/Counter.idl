@@ -1,0 +1,6 @@
+// Body serialized by the native and ESP-IDF DDS-XRCE examples.
+// Use the same DDS type name, field order, and XCDR1 representation at peers.
+struct ESPOS_Counter {
+    unsigned long index;
+    string message;
+};
